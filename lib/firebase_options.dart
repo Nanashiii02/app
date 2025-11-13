@@ -56,13 +56,12 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAewVhbSDMdr83YYhuHHfx0fsD7karrrLE',
-    appId: '1:207745791533:android:62d6f9ad967b3ec63b6aa4',
+    apiKey: 'AIzaSyAljLBLaELnqgE6FQFuPuUjLYRp-Vu1cuc',
+    appId: '1:207745791533:android:c1e69ffd341b31093b6aa4',
     messagingSenderId: '207745791533',
     projectId: 'myapp-da297',
-    storageBucket: 'myapp-da297.appspot.com',
-    databaseURL:
-        'https://myapp-da297-default-rtdb.asia-southeast1.firebasedatabase.app/',
+    databaseURL: 'https://myapp-da297-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'myapp-da297.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
